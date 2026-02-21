@@ -1,0 +1,5 @@
+variant,test_recall,test_ndcg
+RoGCL-Full,0.2277,0.2600
+RoGCL-w/o Local,0.0206,0.0243
+RoGCL-w/o Global,0.2147,0.2509
+RoGCL-w/o InfoBN,0.2181,0.2490
